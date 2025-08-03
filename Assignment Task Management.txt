@@ -7,13 +7,13 @@ USECASE
 1. User can create a project with the title and description.
 2. User can add section / columns in the project
 3. User can add task in the section with the task title, description and asign to user by selecting due date with the status (Pending, Inprogress, Completed, Closed).
-4. User can add user and also select the user role as (Designer, Developer, Video Editor, Content Creator)
+4. User can login and register & create project, section, task and assign task to any user.
 
 SCOPE
     - Project
         - Create Section / Columns
             - Task
-                - Asign User + add new user
+                - Asign task to any User
                     - User can change status, asign task to other users and able to change section of the task
 
 Data Scope of each module

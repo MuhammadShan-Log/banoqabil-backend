@@ -8,5 +8,4 @@ router.route('/register')
 router.route('/login')
     .post(Login)
 
-
 module.exports = router

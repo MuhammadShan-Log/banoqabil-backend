@@ -12,5 +12,4 @@ router.route('/:id')
     .get(getSectionById)
     .delete(deleteSection)
 
-
 module.exports = router

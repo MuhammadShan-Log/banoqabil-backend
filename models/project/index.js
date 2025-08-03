@@ -1,7 +1,6 @@
 const mongoose = require("mongoose");
 
 const projectStatus = require("../../enums/projectStatus");
-const { unitToPixels } = require("puppeteer");
 
 const projectSchema = mongoose.Schema(
   {
